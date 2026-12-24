@@ -1,0 +1,21 @@
+YOUR NAME
+Student Developer | Dhaka, Bangladesh
+your.email@example.com | +880 1XXX-XXXXXX
+GitHub: https://github.com/your-username | LinkedIn: https://www.linkedin.com/in/your-profile
+
+PROFILE
+Computing student learning to build useful, accessible web experiences. Interested in front-end development, responsive interfaces, and collaborative software projects.
+
+EDUCATION
+B.Sc. in Computer Science & Engineering — Your University (2023–Present)
+Higher Secondary Certificate, Science — Your College (2020–2022)
+
+SKILLS
+HTML5, CSS3, Bootstrap, JavaScript, Git, Python, PHP, MySQL, VS Code, Figma
+
+PROJECTS
+Study Bloom — Student weekly planner interface concept (HTML, CSS, JavaScript)
+Slowday Café — Responsive café landing page concept (Bootstrap, CSS, Figma)
+Pocket Budget — Personal budget dashboard concept (HTML, CSS, JavaScript)
+
+Replace this sample with your real details and export it as a PDF before applying.
