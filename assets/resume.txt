@@ -1,21 +1,33 @@
-YOUR NAME
-Student Developer | Dhaka, Bangladesh
-your.email@example.com | +880 1XXX-XXXXXX
-GitHub: https://github.com/your-username | LinkedIn: https://www.linkedin.com/in/your-profile
+MD. SABBIR HOSSAIN EVAN
+Mobile App Developer & Web Developer | Dhaka, Bangladesh
+evansabbir31@gmail.com | +880 1327284962
+GitHub: https://github.com/SabbirHossainEvan
+LinkedIn: https://www.linkedin.com/in/sabbirhossainevan/
+Portfolio: https://md-sabbir-hossain-evan.vercel.app/
 
 PROFILE
-Computing student learning to build useful, accessible web experiences. Interested in front-end development, responsive interfaces, and collaborative software projects.
+Mobile App & Web Developer with 3+ years of experience creating clean, responsive, user-centered digital solutions. Specializes in React Native cross-platform mobile development and modern web applications built with React and Next.js. Focused on mobile-first development, performance, and intuitive user experiences.
 
 EDUCATION
-B.Sc. in Computer Science & Engineering — Your University (2023–Present)
-Higher Secondary Certificate, Science — Your College (2020–2022)
+Computer Engineering ? Dhaka Polytechnic Institute
 
 SKILLS
-HTML5, CSS3, Bootstrap, JavaScript, Git, Python, PHP, MySQL, VS Code, Figma
+React Native, Expo, React.js, Next.js, TypeScript, C, C++, Java, Python, Node.js, MongoDB, Firebase, REST APIs, GraphQL, Git, competitive programming, problem solving.
 
-PROJECTS
-Study Bloom — Student weekly planner interface concept (HTML, CSS, JavaScript)
-Slowday Café — Responsive café landing page concept (Bootstrap, CSS, Figma)
-Pocket Budget — Personal budget dashboard concept (HTML, CSS, JavaScript)
+PROFESSIONAL EXPERIENCE
+Junior Software Developer ? Sparktech Agency | Dec 2025?May 2026 | Dhaka, Bangladesh
+Developed and maintained web and mobile applications, built features, wrote clean code, resolved technical issues, and improved user experience.
 
-Replace this sample with your real details and export it as a PDF before applying.
+Frontend Developer ? Nexgen Innovators | Oct 2024?Nov 2025 | Dhaka, Bangladesh
+Built responsive web applications using React, Next.js, and Tailwind CSS. Implemented Firebase Authentication, optimized UI performance, and developed reusable components.
+
+Frontend Developer Intern ? CodeNext IT | Mar 2023?Dec 2023 | Pabna, Bangladesh
+Developed and optimized responsive interfaces using React, JavaScript, HTML5, and CSS3. Integrated REST APIs and supported cross-browser compatibility.
+
+SELECTED PROJECTS
+KomTaka.com ? Fintech and digital payments platform for transfers, bill payments, and financial management.
+LinkooTo ? E-commerce platform with product search, payments, wishlist, order tracking, and cart management.
+MediTrust ? Healthcare and telemedicine web application for patient-doctor communication, appointments, and medical records.
+Direct Reinigen App ? Mobile companion app for booking management, job status, location tracking, and notifications.
+UK INKIND ? Accessible digital EMDR therapy platform with guided instructions and progress tracking.
+Korean Vision ? AI-powered skincare recommendation app with skin analysis and personalized routines.
